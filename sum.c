@@ -1,7 +1,10 @@
+#include <stdio.h>
+
 int sum(int a, int b) {
     return a+b;
 }
 
 int main(void) {
-    return sum(10,20);
+    printf("Sum of 3 and 4 is: %d\n", sum(3, 4));
+    return 0;
 }
