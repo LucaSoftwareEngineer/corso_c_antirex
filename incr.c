@@ -32,5 +32,11 @@ int main(void) {
     short c = 10;
     printf("%d\n", c);
 
+    //intptr_t ptr = (intptr_t)&c; //intptr_t è un tipo di dato intero che può contenere un puntatore
+    //uintptr_t ptr = (uintptr_t)&c; //uintptr_t è un tipo di dato intero che può contenere un puntatore
+    //uint64_t ptr = (uint64_t)&c; //uint64_t è un tipo di dato intero che può contenere un puntatore
+    //nota: questi tipi ci servono se vogliamo fare operazioni sui puntatori come sommare o sottrarre un numero di byte, oppure confrontare due puntatori
+
+
     return 0;
 }
